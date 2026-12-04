@@ -7,6 +7,17 @@
   "address": "Wesselsmindevej 17, 2850 Nærum",
   "cvr": "35699279",
   "year": "2026",
+  "gallery": [
+    { "path": "img-4947-scaled.jpg", "alt": "FestOrkestret live 1" },
+    { "path": "img-5695edit-scaled.jpg", "alt": "FestOrkestret live 2" },
+    { "path": "img-5855-scaled.jpg", "alt": "FestOrkestret live 3" },
+    { "path": "img-5832-scaled.jpg", "alt": "FestOrkestret live 4" },
+    { "path": "img-5793-scaled-1.jpeg", "alt": "FestOrkestret live 5" },
+    { "path": "img-5742-scaled.jpg", "alt": "FestOrkestret live 6" },
+    { "path": "img-5741-scaled.jpg", "alt": "FestOrkestret live 7" },
+    { "path": "img-5720-scaled.jpg", "alt": "FestOrkestret live 8" },
+    { "path": "img-5642-scaled.jpg", "alt": "FestOrkestret live 9" }
+  ],
   "repertoire": [
     { "title": "All That She Wants", "artist": "Ace of Base" },
     { "title": "Angles", "artist": "Robbie Williams" },
