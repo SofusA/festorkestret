@@ -7,6 +7,63 @@
   "address": "Wesselsmindevej 17, 2850 Nærum",
   "cvr": "35699279",
   "year": "2026",
+  "videos": [
+    {
+      "title": "Nyere hits",
+      "image-path": "video-nyere-hits.jpg",
+      "url": "https://www.youtube.com/watch?v=ppoj5lr2xF4"
+    },
+    {
+      "title": "Klassikere",
+      "image-path": "video-klassikere.jpg",
+      "url": "https://www.youtube.com/watch?v=86yE7uD76mo"
+    },
+    {
+      "title": "Livevideo 3",
+      "image-path": "video-live-3.jpg",
+      "url": "https://www.youtube.com/watch?v=0g3-mfSuwqE"
+    },
+    {
+      "title": "Livevideo 4",
+      "image-path": "video-live-4.jpg",
+      "url": "https://www.youtube.com/watch?v=LvWnkixXWVc"
+    },
+    {
+      "title": "Livevideo 5",
+      "image-path": "video-live-5.jpg",
+      "url": "https://www.youtube.com/watch?v=ByUOoEPMG_g"
+    },
+    {
+      "title": "Livevideo 6",
+      "image-path": "video-live-6.jpg",
+      "url": "https://www.youtube.com/watch?v=eHWEjJpBIa4"
+    }
+  ],
+  "testimonial": [
+    {
+      "quote": "Dansegulvet var fyldt fra start til slut.",
+      "author": "Lone Schou"
+    },
+    { "quote": "De skabte rigtig god danselyst.", "author": "Pia, RockWool" },
+    {
+      "quote": "Professionelle og gode til at læse publikum.",
+      "author": "Kasper og Karoline"
+    }
+  ],
+  "references": [
+    { "path": "nordisk-film-logo.jpg", "alt": "nordisk-film-logo" },
+    { "path": "nimb-logo.jpg", "alt": "nimb-logo" },
+    { "path": "miljoestyrelsen-logo.jpg", "alt": "miljoestyrelsen-logo" },
+    { "path": "ibm-logo.jpg", "alt": "ibm-logo" },
+    { "path": "festugen-logo.jpg", "alt": "festugen-logo" },
+    { "path": "fdm-logo.jpg", "alt": "fdm-logo" },
+    { "path": "dtu-logo.jpg", "alt": "dtu-logo" },
+    { "path": "dinero-logo.jpg", "alt": "dinero-logo" },
+    { "path": "rockwool-logo.jpg", "alt": "rockwool-logo" },
+    { "path": "orsted-logo.jpg", "alt": "orsted-logo" },
+    { "path": "american-express-logo.jpg", "alt": "american-express-logo" },
+    { "path": "visma-logo.jpg", "alt": "visma-logo" }
+  ],
   "gallery": [
     { "path": "img-4947-scaled.jpg", "alt": "FestOrkestret live 1" },
     { "path": "img-5695edit-scaled.jpg", "alt": "FestOrkestret live 2" },

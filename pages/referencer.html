@@ -22,102 +22,22 @@
       <div class="wrap py-20">
         <h2 class="text-3xl">Referencer</h2>
         <ul class="mt-12 grid grid-cols-3 gap-8 md:grid-cols-5">
-          <!-- TODO: ind i site.json -->
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="nordisk-film-logo.jpg";
-            alt="nordisk-film-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="nimb-logo.jpg";
-            alt="nimb-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="miljoestyrelsen-logo.jpg";
-            alt="miljoestyrelsen-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="ibm-logo.jpg";
-            alt="ibm-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="festugen-logo.jpg";
-            alt="festugen-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="fdm-logo.jpg";
-            alt="fdm-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="dtu-logo.jpg";
-            alt="dtu-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="dinero-logo.jpg";
-            alt="dinero-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="rockwool-logo.jpg";
-            alt="rockwool-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="orsted-logo.jpg";
-            alt="orsted-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="american-express-logo.jpg";
-            alt="american-express-logo"
-          ) {}
-          @defer (
-            reference-logo.html;
-            root=root;
-            image="visma-logo.jpg";
-            alt="visma-logo"
-          ) {}
+          @for (item in references) {
+            @defer (
+              reference-logo.html;
+              root=root;
+              image=item.path;
+              alt=item.alt
+            ) {}
+          }
         </ul>
       </div>
     </section>
     <section class="bg-ink text-paper">
       <div class="wrap grid gap-8 py-20 md:grid-cols-3">
-        <!-- TODO: ind i site.json -->
-        @defer (
-          testimonial.html;
-          quote="Dansegulvet var fyldt fra start til slut.";
-          author="Lone Schou"
-        ) {}
-
-        @defer (
-          testimonial.html;
-          quote="De skabte rigtig god danselyst.";
-          author="Pia, RockWool"
-        ) {}
-
-        @defer (
-          testimonial.html;
-          quote="Professionelle og gode til at læse publikum.";
-          author="Kasper og Karoline"
-        ) {}
+        @for (item in testimonial) {
+          @defer (testimonial.html; quote=item.quote; author=item.author) {}
+        }
       </div>
     </section>
   </main>

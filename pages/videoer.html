@@ -21,49 +21,15 @@
     <section class="bg-ink-2 text-paper">
       <div class="wrap py-20">
         <ul class="grid gap-6 md:grid-cols-2">
-          <!-- TODO: ind i site.json -->
-          @defer (
-            video-card.html;
-            root=root;
-            title="Nyere hits";
-            image="video-nyere-hits.jpg";
-            url="https://www.youtube.com/watch?v=ppoj5lr2xF4"
-          ) {}
-          @defer (
-            video-card.html;
-            root=root;
-            title="Klassikere";
-            image="video-klassikere.jpg";
-            url="https://www.youtube.com/watch?v=86yE7uD76mo"
-          ) {}
-          @defer (
-            video-card.html;
-            root=root;
-            title="Livevideo 3";
-            image="video-live-3.jpg";
-            url="https://www.youtube.com/watch?v=0g3-mfSuwqE"
-          ) {}
-          @defer (
-            video-card.html;
-            root=root;
-            title="Livevideo 4";
-            image="video-live-4.jpg";
-            url="https://www.youtube.com/watch?v=LvWnkixXWVc"
-          ) {}
-          @defer (
-            video-card.html;
-            root=root;
-            title="Livevideo 5";
-            image="video-live-5.jpg";
-            url="https://www.youtube.com/watch?v=ByUOoEPMG_g"
-          ) {}
-          @defer (
-            video-card.html;
-            root=root;
-            title="Livevideo 6";
-            image="video-live-6.jpg";
-            url="https://www.youtube.com/watch?v=eHWEjJpBIa4"
-          ) {}
+          @for (item in videos) {
+            @defer (
+              video-card.html;
+              root=root;
+              title=item.title;
+              image=item.image-path;
+              url=item.url
+            ) {}
+          }
         </ul>
       </div>
     </section>
