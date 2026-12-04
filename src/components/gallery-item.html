@@ -1,0 +1,19 @@
+<li class="{{ sizeClass }}">
+  <button
+    type="button"
+    class="group relative block h-full w-full overflow-hidden bg-ink-2"
+    aria-label="Åbn billede: {{ alt }}"
+  >
+    <img
+      src="{{ root }}assets/dummy-image.jpg"
+      alt="{{ alt }}"
+      loading="lazy"
+      decoding="async"
+      class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+    />
+    <span
+      class="absolute inset-0 bg-ink/0 transition-colors duration-300 group-hover:bg-ink/15"
+      aria-hidden="true"
+    ></span>
+  </button>
+</li>

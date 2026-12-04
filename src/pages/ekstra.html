@@ -1,0 +1,52 @@
+@defer (base.html; root=root; title="Ekstra – FestOrkestret";
+description="Suppler FestOrkestrets livemusik med DJ, blæsergruppe eller en
+kendt artist."; phone=phone; phoneHref=phoneHref; email=email; address=address;
+cvr=cvr; year=year) {
+<main id="indhold">
+  @defer (page-hero.html; root=root; heading="Ekstra"; intro="Hvis du vil have
+  et ekstra krydderi til din fest, kan vi inkludere en DJ, en blæsergruppe eller
+  en kendt artist.") {}
+  <section class="bg-paper text-text-dark">
+    <div class="wrap grid gap-12 py-14 md:py-20 lg:grid-cols-12">
+      <article class="space-y-12 lg:col-span-8 xl:col-span-7">
+        <section>
+          <h2 class="text-3xl">DJ</h2>
+          <p class="mt-5 leading-7">
+            Vi kan levere en DJ som en del af vores show. DJ'en spiller på vores
+            lyd- og lysanlæg, og vi tager os af koordinering og aftaler. Vi
+            samarbejder med flere dygtige DJ's, blandt andet DJ Nicklas fra
+            Magna, som forstår at få folk på dansegulvet.
+          </p>
+          @defer (content-image.html; root=root; alt="DJ på scenen") {} @defer
+          (content-image.html; root=root; alt="Dansende gæster til DJ-musik") {}
+        </section>
+        <section>
+          <h2 class="text-3xl">Blæsergruppe</h2>
+          <p class="mt-5 leading-7">
+            Hvis du har mere plads til festen, kan vi supplere showet med en
+            blæsergruppe, som giver koncerten ekstra energi. Saxofonist Jan
+            Kaspersen har lavet blæserarrangementer til vores sange.
+          </p>
+          @defer (content-image.html; root=root; alt="Blæsergruppe spiller med
+          FestOrkestret") {} @defer (content-image.html; root=root;
+          alt="Saxofonist på scenen") {}
+        </section>
+        <section>
+          <h2 class="text-3xl">Artist</h2>
+          <p class="mt-5 leading-7">
+            Hvis du vil give koncerten et ekstra prik over i'et, kan vi invitere
+            en kendt artist med på scenen til at synge nogle af deres bedst
+            kendte sange. Det kunne for eksempel være Ida Corr, Peter A.G. eller
+            Wafande.
+          </p>
+          @defer (content-image.html; root=root; alt="Gæsteartist på scenen") {}
+          @defer (content-image.html; root=root; alt="Kendt artist optræder med
+          bandet") {}
+        </section>
+      </article>
+      @defer (contact-aside.html; root=root; phone=phone; phoneHref=phoneHref;
+      email=email) {}
+    </div>
+  </section>
+</main>
+}

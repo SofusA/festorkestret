@@ -1,0 +1,46 @@
+<section
+  class="relative isolate flex min-h-[440px] items-end overflow-hidden bg-ink text-paper md:min-h-[560px]"
+>
+  <img
+    src="{{ root }}assets/dummy-image.jpg"
+    alt=""
+    class="absolute inset-0 -z-20 h-full w-full object-cover animate-kenburns"
+  />
+  <div class="absolute inset-0 -z-10 bg-black/40" aria-hidden="true"></div>
+  <div
+    class="absolute inset-x-0 top-0 -z-10 h-48 bg-gradient-to-b from-black/85 via-black/40 to-transparent"
+    aria-hidden="true"
+  ></div>
+  <div
+    class="absolute inset-x-0 bottom-0 -z-10 h-[75%] bg-gradient-to-t from-black via-black/60 to-transparent"
+    aria-hidden="true"
+  ></div>
+  <div class="wrap pb-10 pt-32 md:pb-14 md:pt-40">
+    <nav
+      aria-label="Brødkrumme"
+      class="mb-5 text-xs text-paper/70 md:text-[0.8rem]"
+    >
+      <ol class="flex flex-wrap items-center gap-1.5">
+        <li>
+          <a class="transition-colors hover:text-coral" href="{{ root }}"
+            >Forside</a
+          >
+        </li>
+        <li aria-hidden="true">/</li>
+        <li>
+          <a
+            class="transition-colors hover:text-coral"
+            href="{{ root }}festorkestret/"
+            >FestOrkestret</a
+          >
+        </li>
+        <li aria-hidden="true">/</li>
+        <li aria-current="page" class="text-paper">{{ heading }}</li>
+      </ol>
+    </nav>
+    <h1 class="max-w-4xl text-[clamp(1.9rem,1.1rem+3vw,3.6rem)] leading-[1.1]">
+      {{ heading }}
+    </h1>
+    <p class="mt-5 max-w-2xl whitespace-pre-line text-paper/85">{{ intro }}</p>
+  </div>
+</section>
