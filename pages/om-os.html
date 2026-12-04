@@ -1,0 +1,54 @@
+@defer (base.html; root=root; title="Om os – FestOrkestret";
+description="FestOrkestret er et liveband, der leverer en personlig musikalsk
+oplevelse til enhver fest."; phone=phone; phoneHref=phoneHref; email=email;
+address=address; cvr=cvr; year=year) {
+<main id="indhold">
+  @defer (page-hero.html; root=root; heading="Om os"; intro="Danmarks bedste
+  orkester til festen.") {}
+  <section class="bg-paper text-text-dark">
+    <div class="wrap grid gap-12 py-14 md:py-20 lg:grid-cols-12">
+      <article class="space-y-5 leading-7 lg:col-span-8 xl:col-span-7">
+        <p>
+          <strong>FestOrkestret</strong> – Danmarks bedste orkester til festen.
+        </p>
+        <p>
+          Vi er et af landets bedste livebands og leverer en enestående og
+          personlig musikalsk oplevelse til enhver fest. Med vores blanding af
+          velkendte hits og overraskende arrangementer får vi publikum til at
+          danse og synge med.
+        </p>
+        <p>
+          Med både en kvindelig og en mandlig forsanger spiller vi en varieret
+          vifte af sange, fra funket soul og disco til 80'er-klassikere og de
+          nyeste pophits.
+        </p>
+        <p>
+          Vi skaber en nærværende koncertoplevelse med et vellydende lydanlæg og
+          et effektfuldt koreograferet lysshow.
+        </p>
+        <p>
+          Vi tilpasser musikken til enhver fest. Før festen kan du og dine
+          gæster vælge sange fra vores online sangliste, som vi bruger til at
+          skræddersy den perfekte sætliste.
+        </p>
+        <p>
+          Vi har tidligere spillet med blandt andre Burhan G, TV-2, Big Fat
+          Snake og Medina.
+        </p>
+        <h2 class="pt-4 text-3xl">Vi er</h2>
+        <ul class="list-disc space-y-1 pl-5">
+          <li>Thora W. Kruse, vokal og percussion</li>
+          <li>Steffen Addington, guitar og vokal</li>
+          <li>Tommy Nissen, trommer</li>
+          <li>Steven Ardilsø, bas</li>
+        </ul>
+        @defer (content-image.html; root=root; alt="FestOrkestret") {}
+      </article>
+      @defer (contact-aside.html; root=root; phone=phone; phoneHref=phoneHref;
+      email=email) {}
+    </div>
+  </section>
+  @defer (gallery-section.html; root=root; backgroundClass="bg-ink text-paper")
+  {}
+</main>
+}

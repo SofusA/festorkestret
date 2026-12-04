@@ -1,0 +1,22 @@
+<section class="{{ backgroundClass }}">
+  <div class="wrap py-14 md:py-20">
+    <p class="eyebrow">Galleri</p>
+    <h2 class="mt-4 text-3xl">
+      Billeder fra nogle af de fester vi har spillet til.
+    </h2>
+    <ul
+      class="mt-10 grid grid-flow-dense auto-rows-[38vw] grid-cols-2 gap-2 sm:auto-rows-[26vw] md:auto-rows-[200px] md:grid-cols-4 md:gap-3"
+    >
+      @defer (gallery-item.html; root=root; alt="FestOrkestret spiller live";
+      sizeClass="col-span-2 row-span-2") {} @defer (gallery-item.html;
+      root=root; alt="Sangerinde og guitarist"; sizeClass="") {} @defer
+      (gallery-item.html; root=root; alt="Guitarist på scenen"; sizeClass="") {}
+      @defer (gallery-item.html; root=root; alt="Bandet spiller til fest";
+      sizeClass="") {} @defer (gallery-item.html; root=root; alt="FestOrkestret
+      live"; sizeClass="") {} @defer (gallery-item.html; root=root;
+      alt="Liveband på scenen"; sizeClass="") {} @defer (gallery-item.html;
+      root=root; alt="FestOrkestret koncert"; sizeClass="col-span-2 row-span-2")
+      {}
+    </ul>
+  </div>
+</section>

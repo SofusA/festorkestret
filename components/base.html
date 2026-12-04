@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="da">
+  @defer (head.html; root=root; title=title; description=description) {}
+  <body>
+    <a
+      href="#indhold"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-coral focus:px-4 focus:py-2 focus:text-white"
+      >Spring til indhold</a
+    >
+    @defer (header.html; root=root; phone=phone; phoneHref=phoneHref;
+    email=email) {} {{ content }} @defer (footer.html; root=root; phone=phone;
+    phoneHref=phoneHref; email=email; address=address; cvr=cvr; year=year) {}
+    <script src="{{ root }}assets/site.js" defer></script>
+  </body>
+</html>

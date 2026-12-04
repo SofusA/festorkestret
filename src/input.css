@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@source "../components/**/*.html";
+@source "../pages/**/*.html";
+@theme {
+  --color-ink: #16181e;
+  --color-ink-2: #21242c;
+  --color-paper: #f4f1ea;
+  --color-coral: #ea634b;
+  --color-coral-dark: #cf4f39;
+  --color-text-dark: #1c1e24;
+  --font-display: Georgia, serif;
+  --font-sans: Arial, sans-serif;
+  --animate-marquee: marquee 35s linear infinite;
+  --animate-kenburns: kenburns 9s linear both;
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes kenburns {
+    to {
+      transform: scale(1.06);
+    }
+  }
+}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-text-dark);
+    font-family: var(--font-sans);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+@utility wrap {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 77.5rem;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+}
+@utility btn {
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-coral);
+  padding: 0.75rem 1.5rem;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 200ms;
+  &:hover {
+    background: var(--color-coral-dark);
+  }
+}
+@utility eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--color-coral);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  &::before {
+    width: 2rem;
+    height: 1px;
+    background: var(--color-coral);
+    content: "";
+  }
+}

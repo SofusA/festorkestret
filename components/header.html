@@ -1,0 +1,67 @@
+<header class="fixed inset-x-0 top-0 z-50 bg-ink text-paper shadow-sm">
+  <div class="wrap flex h-16 items-center justify-between gap-5 md:h-[72px]">
+    <a
+      href="{{ root }}"
+      class="shrink-0 font-display text-xl font-bold tracking-wide"
+      >FestOrkestret</a
+    >
+    <nav aria-label="Hovedmenu" class="hidden min-[1100px]:block">
+      <ul class="flex items-center gap-6 text-sm">
+        <li><a class="hover:text-coral" href="{{ root }}">Forside</a></li>
+        <li><a class="hover:text-coral" href="{{ root }}om-os/">Om os</a></li>
+        <li>
+          <a class="hover:text-coral" href="{{ root }}videoer/">Livevideoer</a>
+        </li>
+        <li>
+          <a class="hover:text-coral" href="{{ root }}billeder/">Billeder</a>
+        </li>
+        <li>
+          <a class="hover:text-coral" href="{{ root }}repertoire/"
+            >Repertoire</a
+          >
+        </li>
+        <li>
+          <a class="hover:text-coral" href="{{ root }}referencer/"
+            >Referencer</a
+          >
+        </li>
+        <li><a class="hover:text-coral" href="{{ root }}ekstra/">Ekstra</a></li>
+        <li>
+          <a class="hover:text-coral" href="{{ root }}downloads/">Downloads</a>
+        </li>
+        <li><a class="hover:text-coral" href="{{ root }}priser/">Priser</a></li>
+      </ul>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a class="btn hidden min-[1100px]:inline-flex" href="tel:{{ phoneHref }}"
+        >Ring {{ phone }}</a
+      ><button
+        type="button"
+        class="nav-toggle grid h-11 w-11 place-items-center text-2xl min-[1100px]:hidden"
+        aria-expanded="false"
+        aria-controls="mobilmenu"
+        aria-label="Åbn menu"
+      >
+        ☰
+      </button>
+    </div>
+  </div>
+  <nav
+    id="mobilmenu"
+    aria-label="Mobilmenu"
+    class="hidden max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-paper/10 bg-ink min-[1100px]:hidden"
+  >
+    <ul class="wrap grid grid-cols-2 gap-x-5 py-5">
+      <li><a class="block py-3" href="{{ root }}">Forside</a></li>
+      <li><a class="block py-3" href="{{ root }}om-os/">Om os</a></li>
+      <li><a class="block py-3" href="{{ root }}videoer/">Livevideoer</a></li>
+      <li><a class="block py-3" href="{{ root }}billeder/">Billeder</a></li>
+      <li><a class="block py-3" href="{{ root }}repertoire/">Repertoire</a></li>
+      <li><a class="block py-3" href="{{ root }}referencer/">Referencer</a></li>
+      <li><a class="block py-3" href="{{ root }}ekstra/">Ekstra</a></li>
+      <li><a class="block py-3" href="{{ root }}downloads/">Downloads</a></li>
+      <li><a class="block py-3" href="{{ root }}priser/">Priser</a></li>
+      <li><a class="block py-3" href="{{ root }}kontakt/">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>

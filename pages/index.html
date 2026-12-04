@@ -1,0 +1,89 @@
+@defer (base.html; root=root; title="FestOrkestret – Musik til fest";
+description="FestOrkestret spiller levende musik til bryllupper, fødselsdage,
+jubilæer og firmafester."; phone=phone; phoneHref=phoneHref; email=email;
+address=address; cvr=cvr; year=year) {
+<main id="indhold">
+  <section
+    class="relative flex min-h-[680px] items-end overflow-hidden bg-ink text-paper md:min-h-screen"
+  >
+    <img
+      src="{{ root }}assets/dummy-image.jpg"
+      alt="FestOrkestret spiller for et dansende publikum"
+      class="absolute inset-0 h-full w-full object-cover animate-kenburns"
+    />
+    <div
+      class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/20"
+    ></div>
+    <div class="relative wrap pb-16 pt-32">
+      <h1 class="max-w-5xl text-[clamp(2.2rem,6vw,4.7rem)] leading-[1.05]">
+        Med FestOrkestret får du det helt rigtige liveband, når festens
+        <em class="text-coral">klimaks</em> skal være på
+        <em class="text-coral">dansegulvet.</em>
+      </h1>
+      <a class="btn mt-10" href="#om">Læs mere</a>
+    </div>
+  </section>
+  <section class="overflow-hidden bg-coral py-5 text-white">
+    <p class="animate-marquee whitespace-nowrap font-display text-2xl">
+      Funket soul · Disko · 80'er klassikere · Pop hits · Bryllupper ·
+      Firmafester · Funket soul · Disko · 80'er klassikere · Pop hits ·
+      Bryllupper · Firmafester ·
+    </p>
+  </section>
+  <section id="om" class="bg-paper">
+    <div class="wrap grid items-center gap-12 py-20 lg:grid-cols-2">
+      <img
+        src="{{ root }}assets/dummy-image.jpg"
+        alt="FestOrkestrets musikere"
+        class="aspect-[3/2] w-full object-cover"
+      />
+      <div>
+        <p class="eyebrow">Om FestOrkestret</p>
+        <h2 class="mt-5 text-4xl">Danmarks bedste orkester til festen</h2>
+        <p class="mt-6 leading-7 text-text-dark/75">
+          Vi leverer en personlig musikalsk oplevelse med velkendte hits og
+          arrangementer, der får publikum til at danse og synge med.
+        </p>
+        <a
+          class="mt-8 inline-block font-medium text-coral"
+          href="{{ root }}kontakt/"
+          >Kontakt os →</a
+        >
+      </div>
+    </div>
+  </section>
+  <section class="bg-ink text-paper">
+    <div class="wrap py-20">
+      <p class="eyebrow">Til festen</p>
+      <h2 class="mt-5 text-4xl">Musik til enhver fest</h2>
+      <div class="mt-10 grid gap-5 md:grid-cols-3">
+        @defer (feature-card.html; root=root; title="Bryllups- og
+        fødselsdagsfester") {} @defer (feature-card.html; root=root;
+        title="Firma- og byfester") {} @defer (feature-card.html; root=root;
+        title="Ekstra") {}
+      </div>
+    </div>
+  </section>
+  <section class="bg-paper">
+    <div class="wrap py-20">
+      <p class="eyebrow">Referencer</p>
+      <h2 class="mt-5 text-4xl">Anbefalinger</h2>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        <blockquote class="border-t-2 border-coral pt-6">
+          “FestOrkestret løftede vores fest og fyldte dansegulvet fra først til
+          sidst.”
+          <footer class="mt-5 font-medium">Lone Schou, Thura</footer>
+        </blockquote>
+        <blockquote class="border-t-2 border-coral pt-6">
+          “De skabte rigtig god danselyst. Tusind tak for den gode vejledning.”
+          <footer class="mt-5 font-medium">Pia, RockWool</footer>
+        </blockquote>
+        <blockquote class="border-t-2 border-coral pt-6">
+          “Professionelle, talentfulde og fantastiske til at læse publikum.”
+          <footer class="mt-5 font-medium">Kasper og Karoline</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+</main>
+}
