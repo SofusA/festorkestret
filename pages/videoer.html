@@ -1,28 +1,76 @@
-@defer (base.html; root=root; title="Livevideoer – FestOrkestret";
-description="Koncertoptagelser og livevideoer med FestOrkestret."; phone=phone;
-phoneHref=phoneHref; email=email; address=address; cvr=cvr; year=year) {
-<main id="indhold">
-  @defer (page-hero.html; root=root; heading="Livevideoer";
-  intro="Koncertoptagelser og livevideoer") {}
-  <section class="bg-ink-2 text-paper">
-    <div class="wrap py-14 md:py-20">
-      <ul class="grid gap-5 md:grid-cols-2 md:gap-6">
-        @defer (video-card.html; root=root; title="Nyere hits";
-        url="https://www.youtube.com/watch?v=ppoj5lr2xF4") {} @defer
-        (video-card.html; root=root; title="Klassikere";
-        url="https://www.youtube.com/watch?v=86yE7uD76mo") {} @defer
-        (video-card.html; root=root; title="Livevideo 3";
-        url="https://www.youtube.com/watch?v=0g3-mfSuwqE") {} @defer
-        (video-card.html; root=root; title="Livevideo 4";
-        url="https://www.youtube.com/watch?v=LvWnkixXWVc") {} @defer
-        (video-card.html; root=root; title="Livevideo 5";
-        url="https://www.youtube.com/watch?v=ByUOoEPMG_g") {} @defer
-        (video-card.html; root=root; title="Livevideo 6";
-        url="https://www.youtube.com/watch?v=eHWEjJpBIa4") {}
-      </ul>
-    </div>
-  </section>
-  @defer (gallery-section.html; root=root; backgroundClass="bg-paper
-  text-text-dark") {}
-</main>
+@defer (
+  base.html;
+  root=root;
+  phone=phone;
+  phoneHref=phoneHref;
+  email=email;
+  address=address;
+  cvr=cvr;
+  year=year;
+  title="Livevideoer – FestOrkestret";
+  description="Livevideoer"
+) {
+  <main id="indhold">
+    @defer (
+      page-hero.html;
+      root=root;
+      heading="Livevideoer";
+      intro="Koncertoptagelser og livevideoer.";
+      image="6.jpg"
+    ) {}
+    <section class="bg-ink-2 text-paper">
+      <div class="wrap py-20">
+        <ul class="grid gap-6 md:grid-cols-2">
+          @defer (
+            video-card.html;
+            root=root;
+            title="Nyere hits";
+            image="video-nyere-hits.jpg";
+            url="https://www.youtube.com/watch?v=ppoj5lr2xF4"
+          ) {}
+          @defer (
+            video-card.html;
+            root=root;
+            title="Klassikere";
+            image="video-klassikere.jpg";
+            url="https://www.youtube.com/watch?v=86yE7uD76mo"
+          ) {}
+          @defer (
+            video-card.html;
+            root=root;
+            title="Livevideo 3";
+            image="video-live-3.jpg";
+            url="https://www.youtube.com/watch?v=0g3-mfSuwqE"
+          ) {}
+          @defer (
+            video-card.html;
+            root=root;
+            title="Livevideo 4";
+            image="video-live-4.jpg";
+            url="https://www.youtube.com/watch?v=LvWnkixXWVc"
+          ) {}
+          @defer (
+            video-card.html;
+            root=root;
+            title="Livevideo 5";
+            image="video-live-5.jpg";
+            url="https://www.youtube.com/watch?v=ByUOoEPMG_g"
+          ) {}
+          @defer (
+            video-card.html;
+            root=root;
+            title="Livevideo 6";
+            image="video-live-6.jpg";
+            url="https://www.youtube.com/watch?v=eHWEjJpBIa4"
+          ) {}
+        </ul>
+      </div>
+    </section>
+    @defer (
+      gallery-section.html;
+      root=root;
+      backgroundClass="bg-paper
+  text-text-dark"
+    ) {}
+  </main>
 }

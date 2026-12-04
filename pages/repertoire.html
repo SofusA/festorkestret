@@ -1,172 +1,490 @@
-@defer (base.html; root=root; title="Repertoire – FestOrkestret";
-description="Vælg favoritter fra FestOrkestrets repertoire."; phone=phone;
-phoneHref=phoneHref; email=email; address=address; cvr=cvr; year=year) {
-<main id="indhold">
-  @defer (page-hero.html; root=root; heading="Repertoire"; intro="Vær med til at
-  vælge, hvilke sange vi skal spille.") {}
-  <section class="bg-paper text-text-dark">
-    <div class="wrap grid gap-12 py-14 md:py-20 lg:grid-cols-12">
-      <div class="lg:col-span-5">
-        <div class="lg:sticky lg:top-28">
-          <h2 class="text-3xl">Repertoire</h2>
-          <h3 class="mt-5 text-2xl">
-            Vær med til at vælge, hvilke sange vi skal spille
-          </h3>
-          <p class="mt-5 leading-7">
-            Vi tilbyder en personlig musikafstemning, hvor du og dine gæster kan
-            vælge jeres favoritnumre.
-            <a class="text-coral hover:underline" href="{{ root }}kontakt/"
-              >Kontakt os</a
-            >
-            for at få et link, som I kan udfylde og dele med gæsterne.
-          </p>
-          <a class="btn mt-8" href="{{ root }}kontakt/">Kontakt os →</a>
-        </div>
-      </div>
-      <div class="lg:col-span-7">
-        <p class="mb-3 text-sm text-text-dark/60">105 sange</p>
+@defer (
+  base.html;
+  root=root;
+  phone=phone;
+  phoneHref=phoneHref;
+  email=email;
+  address=address;
+  cvr=cvr;
+  year=year;
+  title="Repertoire – FestOrkestret";
+  description="Vælg favoritsange"
+) {
+  <main id="indhold">
+    @defer (
+      page-hero.html;
+      root=root;
+      heading="Repertoire";
+      intro="Vær med til at
+  vælge, hvilke sange vi skal spille.";
+      image="a47k5929-web.jpg"
+    ) {}
+    <section class="bg-paper">
+      <div class="wrap py-20">
         <div class="overflow-x-auto">
-          <table class="w-full border-collapse text-[0.92rem]">
-            <thead class="border-b border-text-dark/20">
+          <table class="w-full">
+            <thead>
               <tr>
-                <th
-                  class="px-3 py-3 text-left text-xs uppercase tracking-wider text-coral"
-                >
-                  Sangtitel
-                </th>
-                <th
-                  class="px-3 py-3 text-left text-xs uppercase tracking-wider text-text-dark/60"
-                >
-                  Kunstner
-                </th>
+                <th class="p-3 text-left">Sangtitel</th>
+                <th class="p-3 text-left">Kunstner</th>
               </tr>
             </thead>
             <tbody>
-              @defer (song-row.html; title="All That She Wants"; artist="Ace of
-              Base") {} @defer (song-row.html; title="Angles"; artist="Robbie
-              Williams") {} @defer (song-row.html; title="Another Brick In The
-              Wall"; artist="Pink Floyd") {} @defer (song-row.html; title="Bad
-              Guy"; artist="Billie Eilish") {} @defer (song-row.html; title="Bag
-              Duggede Ruder"; artist="TV2") {} @defer (song-row.html;
-              title="Blinding Lights"; artist="The Weeknd") {} @defer
-              (song-row.html; title="Blurred Lines"; artist="Robin Thicke") {}
+              @defer (
+                song-row.html;
+                title="All That She Wants";
+                artist="Ace of
+            Base"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Angles";
+                artist="Robbie
+            Williams"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Another Brick In The
+            Wall";
+                artist="Pink Floyd"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Bad
+            Guy";
+                artist="Billie Eilish"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Bag
+            Duggede Ruder";
+                artist="TV2"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Blinding Lights";
+                artist="The Weeknd"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Blurred Lines";
+                artist="Robin Thicke"
+              ) {}
               @defer (song-row.html; title="Boing"; artist="Nik & Jay") {}
-              @defer (song-row.html; title="Cake by the Ocean"; artist="DNCE")
-              {} @defer (song-row.html; title="Can’t Stop The Feeling";
-              artist="Justin Timberlake") {} @defer (song-row.html;
-              title="Celebration"; artist="Kool & Gang") {} @defer
-              (song-row.html; title="Cigar"; artist="Bikstok Røgsystem") {}
+              @defer (
+                song-row.html;
+                title="Cake by the Ocean";
+                artist="DNCE"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Can’t Stop The Feeling";
+                artist="Justin
+            Timberlake"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Celebration";
+                artist="Kool & Gang"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Cigar";
+                artist="Bikstok Røgsystem"
+              ) {}
               @defer (song-row.html; title="Crazy"; artist="Gnarls Barkley") {}
-              @defer (song-row.html; title="Crazy In Love"; artist="Beyonce") {}
-              @defer (song-row.html; title="Dancing on my own"; artist="Robyn")
-              {} @defer (song-row.html; title="Dancing Queen"; artist="Abba") {}
-              @defer (song-row.html; title="Danmark"; artist="Gnags") {} @defer
-              (song-row.html; title="Den Jeg Elsker"; artist="Fenger & Helmig")
-              {} @defer (song-row.html; title="Dig og Mig"; artist="Dieters
-              Lieder") {} @defer (song-row.html; title="Disco Inferno";
-              artist="Tina Turner") {} @defer (song-row.html; title="Dont Dream
-              its over"; artist="Crowded House") {} @defer (song-row.html;
-              title="Dont start now"; artist="Dua Lipa") {} @defer
-              (song-row.html; title="Facination"; artist="Alphabeat") {} @defer
-              (song-row.html; title="Final Song"; artist="Mø") {} @defer
-              (song-row.html; title="Finally"; artist="CeCe Peniston") {} @defer
-              (song-row.html; title="Funky Town"; artist="Lipps Inc") {} @defer
-              (song-row.html; title="Første Kærester På Månen"; artist="TV2") {}
-              @defer (song-row.html; title="Get down on it"; artist="Kool & The
-              Gang") {} @defer (song-row.html; title="Get Lucky"; artist="Daft
-              Punk") {} @defer (song-row.html; title="Gimme Gimme Gimme";
-              artist="Abba") {} @defer (song-row.html; title="Giv Mig Et Smil";
-              artist="Wafande") {} @defer (song-row.html; title="Give It Up";
-              artist="Cut’n’Move") {} @defer (song-row.html; title="Groove is in
-              the Heart"; artist="Deee-Lite") {} @defer (song-row.html;
-              title="Happy"; artist="Pharrell Williams") {} @defer
-              (song-row.html; title="Hot"; artist="Nik & Jay") {} @defer
-              (song-row.html; title="Hung Up"; artist="Madona") {} @defer
-              (song-row.html; title="Hvis Du Forstod"; artist="Sanne
-              Salomonsen") {} @defer (song-row.html; title="I can’t feel my
-              face"; artist="The Weeknd") {} @defer (song-row.html; title="I
-              Will Survive"; artist="Gloria Gaynor") {} @defer (song-row.html;
-              title="I’m So Exited"; artist="Pointer Sisters") {} @defer
-              (song-row.html; title="Into You"; artist="Arianna Grande") {}
-              @defer (song-row.html; title="Jeg i live"; artist="Sanne
-              Salomonsen og Thomas Helmig") {} @defer (song-row.html; title="Jeg
-              Ta’r Imod"; artist="Thomas Helmig") {} @defer (song-row.html;
-              title="Jeg Vil Lade Lyset Brænde"; artist="Ray Dee Ohh") {} @defer
-              (song-row.html; title="Jul Det Cool"; artist="MC Einar") {} @defer
-              (song-row.html; title="Kiss"; artist="Prince") {} @defer
-              (song-row.html; title="Kom Tilbage Nu"; artist="DanseOrkestret")
-              {} @defer (song-row.html; title="Kun For Mig"; artist="Medina") {}
-              @defer (song-row.html; title="Lady"; artist="Modjo") {} @defer
-              (song-row.html; title="Lanternen"; artist="TV2") {} @defer
-              (song-row.html; title="Last Night a DJ saved my life";
-              artist="Indeep") {} @defer (song-row.html; title="Le Freak";
-              artist="Chic") {} @defer (song-row.html; title="Levitating";
-              artist="Dua Lipa") {} @defer (song-row.html; title="Like A
-              Virgin"; artist="Madonna") {} @defer (song-row.html;
-              title="Lovefool"; artist="The Cardigans") {} @defer
-              (song-row.html; title="Lækker"; artist="Nik & Jay") {} @defer
-              (song-row.html; title="Magi I Luften"; artist="Halberg Larsen") {}
-              @defer (song-row.html; title="Material Girl"; artist="Madonna") {}
-              @defer (song-row.html; title="Mercy"; artist="Duffy") {} @defer
-              (song-row.html; title="Move Your Feet"; artist="Junior Senior") {}
-              @defer (song-row.html; title="Movie Klip"; artist="Nephew") {}
-              @defer (song-row.html; title="Movin’ On Up"; artist="M People") {}
-              @defer (song-row.html; title="Mr. Swing King"; artist="Gnags") {}
-              @defer (song-row.html; title="Murder On The Dance Floor";
-              artist="Sophie Baxton") {} @defer (song-row.html; title="Need
-              You"; artist="Faustix") {} @defer (song-row.html; title="Night
-              Fever"; artist="Bee Gees") {} @defer (song-row.html; title="Nine
-              to Five"; artist="Dolly Parton") {} @defer (song-row.html;
-              title="No Roots"; artist="Alice Merton") {} @defer (song-row.html;
-              title="Nærmest Lykkelig"; artist="TV2") {} @defer (song-row.html;
-              title="One Kiss"; artist="Calvin Harris feat. Dua Lipa") {} @defer
-              (song-row.html; title="One More Time"; artist="Britney Spears") {}
-              @defer (song-row.html; title="One Thing"; artist="Amerie") {}
-              @defer (song-row.html; title="Oops I Did It Again";
-              artist="Britney Spears") {} @defer (song-row.html; title="Op med
-              Ho’det"; artist="Natasja") {} @defer (song-row.html;
-              title="Ordinary World"; artist="Duran Duran") {} @defer
-              (song-row.html; title="Personal Jesus"; artist="Depech Mode") {}
-              @defer (song-row.html; title="Please Don’t Lie"; artist="Hugo
-              Helmig") {} @defer (song-row.html; title="Promises"; artist="Sam
-              Smith") {} @defer (song-row.html; title="Rappers Delight";
-              artist="The Sugarhill Gang") {} @defer (song-row.html; title="Rock
-              Your Body"; artist="Justin Timberlake") {} @defer (song-row.html;
-              title="Rocking Around The Christmas Tree"; artist="Kim Wilde") {}
-              @defer (song-row.html; title="September"; artist="Earth, Wind and
-              Fire") {} @defer (song-row.html; title="Sexy Back";
-              artist="Justing Timberlake") {} @defer (song-row.html;
-              title="Shake it up"; artist="Taylor Swift") {} @defer
-              (song-row.html; title="Shape of You"; artist="Ed Sheeran") {}
-              @defer (song-row.html; title="Sing Hallelujah"; artist="Dr.
-              Alban") {} @defer (song-row.html; title="Sing it Back";
-              artist="Moloko") {} @defer (song-row.html; title="Single Ladies";
-              artist="Beyonce") {} @defer (song-row.html; title="Spændt op til
-              lir"; artist="Den Gale Pose") {} @defer (song-row.html;
-              title="Staying Alive"; artist="Bee gees") {} @defer
-              (song-row.html; title="Step It Up"; artist="Stereo MC’s") {}
-              @defer (song-row.html; title="Stupid Man"; artist="Thomas Helmig")
-              {} @defer (song-row.html; title="Take On Me"; artist="A-ha") {}
-              @defer (song-row.html; title="Take Your Mama"; artist="Scissor
-              Sisters") {} @defer (song-row.html; title="Ten Thousand Nights Of
-              Thunder"; artist="Alphabeat") {} @defer (song-row.html; title="The
-              Look"; artist="Roxsette") {} @defer (song-row.html; title="The
-              Seed 2.0"; artist="The Roots") {} @defer (song-row.html;
-              title="Toxic"; artist="Britney Spears") {} @defer (song-row.html;
-              title="Uden Forsvar"; artist="Marie Key") {} @defer
-              (song-row.html; title="Uptown Funk"; artist="Bruno Mars") {}
-              @defer (song-row.html; title="Vil Du Danse Med Mig"; artist="TV2")
-              {} @defer (song-row.html; title="Vilde Kaniner"; artist="Gnags")
-              {} @defer (song-row.html; title="Walking on Sunshine";
-              artist="Katrina and the Waves") {} @defer (song-row.html;
-              title="We are Family"; artist="Sister Sledge") {} @defer
-              (song-row.html; title="You Should Be Dancing"; artist="Bee Gees")
-              {}
+              @defer (
+                song-row.html;
+                title="Crazy In
+            Love";
+                artist="Beyonce"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Dancing on
+            my own";
+                artist="Robyn"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Dancing
+            Queen";
+                artist="Abba"
+              ) {}
+              @defer (song-row.html; title="Danmark"; artist="Gnags") {}
+              @defer (
+                song-row.html;
+                title="Den Jeg Elsker";
+                artist="Fenger & Helmig"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Dig og
+            Mig";
+                artist="Dieters Lieder"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Disco Inferno";
+                artist="Tina Turner"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Dont Dream its over";
+                artist="Crowded House"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Dont start now";
+                artist="Dua Lipa"
+              ) {}
+              @defer (song-row.html; title="Facination"; artist="Alphabeat") {}
+              @defer (song-row.html; title="Final Song"; artist="Mø") {}
+              @defer (song-row.html; title="Finally"; artist="CeCe Peniston") {}
+              @defer (song-row.html; title="Funky Town"; artist="Lipps Inc") {}
+              @defer (
+                song-row.html;
+                title="Første Kærester På Månen";
+                artist="TV2"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Get down on it";
+                artist="Kool & The
+            Gang"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Get Lucky";
+                artist="Daft
+            Punk"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Gimme Gimme Gimme";
+                artist="Abba"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Giv Mig Et Smil";
+                artist="Wafande"
+              ) {}
+              @defer (song-row.html; title="Give It Up"; artist="Cut’n’Move") {}
+              @defer (
+                song-row.html;
+                title="Groove is in
+            the Heart";
+                artist="Deee-Lite"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Happy";
+                artist="Pharrell Williams"
+              ) {}
+              @defer (song-row.html; title="Hot"; artist="Nik & Jay") {}
+              @defer (song-row.html; title="Hung Up"; artist="Madona") {}
+              @defer (
+                song-row.html;
+                title="Hvis Du Forstod";
+                artist="Sanne Salomonsen"
+              ) {}
+              @defer (
+                song-row.html;
+                title="I can’t feel my face";
+                artist="The Weeknd"
+              ) {}
+              @defer (
+                song-row.html;
+                title="I Will Survive";
+                artist="Gloria
+            Gaynor"
+              ) {}
+              @defer (
+                song-row.html;
+                title="I’m So Exited";
+                artist="Pointer Sisters"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Into
+            You";
+                artist="Arianna Grande"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Jeg
+            i live";
+                artist="Sanne Salomonsen og Thomas Helmig"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Jeg Ta’r Imod";
+                artist="Thomas Helmig"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Jeg Vil Lade Lyset Brænde";
+                artist="Ray Dee Ohh"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Jul Det
+            Cool";
+                artist="MC Einar"
+              ) {}
+              @defer (song-row.html; title="Kiss"; artist="Prince") {}
+              @defer (
+                song-row.html;
+                title="Kom Tilbage Nu";
+                artist="DanseOrkestret"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Kun For
+            Mig";
+                artist="Medina"
+              ) {}
+              @defer (song-row.html; title="Lady"; artist="Modjo") {}
+              @defer (song-row.html; title="Lanternen"; artist="TV2") {}
+              @defer (
+                song-row.html;
+                title="Last Night a DJ saved
+            my life";
+                artist="Indeep"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Le
+            Freak";
+                artist="Chic"
+              ) {}
+              @defer (song-row.html; title="Levitating"; artist="Dua Lipa") {}
+              @defer (song-row.html; title="Like A Virgin"; artist="Madonna") {}
+              @defer (
+                song-row.html;
+                title="Lovefool";
+                artist="The Cardigans"
+              ) {}
+              @defer (song-row.html; title="Lækker"; artist="Nik & Jay") {}
+              @defer (
+                song-row.html;
+                title="Magi I Luften";
+                artist="Halberg Larsen"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Material
+            Girl";
+                artist="Madonna"
+              ) {}
+              @defer (song-row.html; title="Mercy"; artist="Duffy") {}
+              @defer (
+                song-row.html;
+                title="Move Your Feet";
+                artist="Junior Senior"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Movie
+            Klip";
+                artist="Nephew"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Movin’ On
+            Up";
+                artist="M People"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Mr. Swing
+            King";
+                artist="Gnags"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Murder On
+            The Dance Floor";
+                artist="Sophie Baxton"
+              ) {}
+              @defer (song-row.html; title="Need You"; artist="Faustix") {}
+              @defer (song-row.html; title="Night Fever"; artist="Bee Gees") {}
+              @defer (
+                song-row.html;
+                title="Nine to Five";
+                artist="Dolly Parton"
+              ) {}
+              @defer (song-row.html; title="No Roots"; artist="Alice Merton") {}
+              @defer (song-row.html; title="Nærmest Lykkelig"; artist="TV2") {}
+              @defer (
+                song-row.html;
+                title="One Kiss";
+                artist="Calvin Harris feat. Dua
+            Lipa"
+              ) {}
+              @defer (
+                song-row.html;
+                title="One More Time";
+                artist="Britney Spears"
+              ) {}
+              @defer (
+                song-row.html;
+                title="One
+            Thing";
+                artist="Amerie"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Oops I Did
+            It Again";
+                artist="Britney Spears"
+              ) {}
+              @defer (song-row.html; title="Op med Ho’det"; artist="Natasja") {}
+              @defer (
+                song-row.html;
+                title="Ordinary World";
+                artist="Duran Duran"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Personal Jesus";
+                artist="Depech Mode"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Please Don’t Lie";
+                artist="Hugo
+            Helmig"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Promises";
+                artist="Sam
+            Smith"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Rappers Delight";
+                artist="The Sugarhill Gang"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Rock
+            Your Body";
+                artist="Justin Timberlake"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Rocking Around The Christmas Tree";
+                artist="Kim Wilde"
+              ) {}
+              @defer (
+                song-row.html;
+                title="September";
+                artist="Earth, Wind and
+            Fire"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Sexy Back";
+                artist="Justing
+            Timberlake"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Shake it up";
+                artist="Taylor Swift"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Shape of
+            You";
+                artist="Ed Sheeran"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Sing
+            Hallelujah";
+                artist="Dr. Alban"
+              ) {}
+              @defer (song-row.html; title="Sing it Back"; artist="Moloko") {}
+              @defer (song-row.html; title="Single Ladies"; artist="Beyonce") {}
+              @defer (
+                song-row.html;
+                title="Spændt op til lir";
+                artist="Den Gale Pose"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Staying Alive";
+                artist="Bee gees"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Step It Up";
+                artist="Stereo MC’s"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Stupid Man";
+                artist="Thomas Helmig"
+              ) {}
+              @defer (song-row.html; title="Take On Me"; artist="A-ha") {}
+              @defer (
+                song-row.html;
+                title="Take Your Mama";
+                artist="Scissor Sisters"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Ten Thousand Nights Of Thunder";
+                artist="Alphabeat"
+              ) {}
+              @defer (song-row.html; title="The Look"; artist="Roxsette") {}
+              @defer (
+                song-row.html;
+                title="The Seed 2.0";
+                artist="The Roots"
+              ) {}
+              @defer (song-row.html; title="Toxic"; artist="Britney Spears") {}
+              @defer (
+                song-row.html;
+                title="Uden
+            Forsvar";
+                artist="Marie Key"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Uptown Funk";
+                artist="Bruno Mars"
+              ) {}
+              @defer (
+                song-row.html;
+                title="Vil Du Danse Med Mig";
+                artist="TV2"
+              ) {}
+              @defer (song-row.html; title="Vilde Kaniner"; artist="Gnags") {}
+              @defer (
+                song-row.html;
+                title="Walking on Sunshine";
+                artist="Katrina and the
+            Waves"
+              ) {}
+              @defer (
+                song-row.html;
+                title="We are Family";
+                artist="Sister Sledge"
+              ) {}
+              @defer (
+                song-row.html;
+                title="You Should
+            Be Dancing";
+                artist="Bee Gees"
+              ) {}
             </tbody>
           </table>
         </div>
       </div>
-    </div>
-  </section>
-</main>
+    </section>
+  </main>
 }

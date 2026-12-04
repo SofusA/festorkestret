@@ -1,26 +1,31 @@
-@defer (base.html; root=root; title="Priser – FestOrkestret";
-description="Kontakt FestOrkestret for et uforpligtende tilbud."; phone=phone;
-phoneHref=phoneHref; email=email; address=address; cvr=cvr; year=year) {
-<main id="indhold">
-  @defer (page-hero.html; root=root; heading="Priser"; intro="Kontakt os for et
-  uforpligtende tilbud til jeres fest.") {}
-  <section class="bg-paper text-text-dark">
-    <div class="wrap py-14 md:py-20">
-      <div class="grid gap-10 lg:grid-cols-12">
-        <div class="lg:col-span-8">
-          <p
-            class="font-display text-[clamp(1.1rem,0.95rem+0.6vw,1.5rem)] leading-snug"
-          >
-            Vores priser varierer afhængigt af festens størrelse, spilletid og
-            placering. Fortæl os om jeres fest, så vender vi tilbage med et
-            uforpligtende tilbud.
-          </p>
-        </div>
-        @defer (contact-aside.html; root=root; phone=phone; phoneHref=phoneHref;
-        email=email) {}
+@defer (
+  base.html;
+  root=root;
+  phone=phone;
+  phoneHref=phoneHref;
+  email=email;
+  address=address;
+  cvr=cvr;
+  year=year;
+  title="Priser – FestOrkestret";
+  description="Få et tilbud"
+) {
+  <main id="indhold">
+    @defer (
+      page-hero.html;
+      root=root;
+      heading="Priser";
+      intro="Kontakt os for et
+  uforpligtende tilbud.";
+      image="priser-hero.jpg"
+    ) {}
+    <section class="bg-paper">
+      <div class="wrap py-20">
+        <p class="font-display text-2xl">
+          Prisen afhænger af festens størrelse, spilletid og placering.
+        </p>
+        @defer (contact-form.html) {}
       </div>
-      @defer (contact-form.html) {}
-    </div>
-  </section>
-</main>
+    </section>
+  </main>
 }

@@ -1,61 +1,122 @@
-@defer (base.html; root=root; title="Referencer & Anbefalinger – FestOrkestret";
-description="Se referencer og anbefalinger fra tidligere koncerter og
-virksomheder."; phone=phone; phoneHref=phoneHref; email=email; address=address;
-cvr=cvr; year=year) {
-<main id="indhold">
-  @defer (page-hero.html; root=root; heading="Referencer & Anbefalinger";
-  intro="Se anbefalinger fra tidligere koncerter og virksomheder, som vi har
-  optrådt for.") {}
-  <section class="bg-paper text-text-dark">
-    <div class="wrap py-14 md:py-20">
-      <div class="max-w-3xl">
+@defer (
+  base.html;
+  root=root;
+  phone=phone;
+  phoneHref=phoneHref;
+  email=email;
+  address=address;
+  cvr=cvr;
+  year=year;
+  title="Referencer – FestOrkestret";
+  description="Referencer og anbefalinger"
+) {
+  <main id="indhold">
+    @defer (
+      page-hero.html;
+      root=root;
+      heading="Referencer & Anbefalinger";
+      intro="Tidligere koncerter og kunder.";
+      image="referencer-hero.jpg"
+    ) {}
+    <section class="bg-paper">
+      <div class="wrap py-20">
         <h2 class="text-3xl">Referencer</h2>
-        <p class="mt-5 leading-7">
-          I løbet af de sidste 10 år har <strong>FestOrkestret</strong> spillet
-          ved adskillige arrangementer. Vi optræder til private fester,
-          bryllupper, firmafester, spillesteder og festivaler.
-        </p>
+        <ul class="mt-12 grid grid-cols-3 gap-8 md:grid-cols-5">
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="nordisk-film-logo.jpg";
+            alt="nordisk-film-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="nimb-logo.jpg";
+            alt="nimb-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="miljoestyrelsen-logo.jpg";
+            alt="miljoestyrelsen-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="ibm-logo.jpg";
+            alt="ibm-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="festugen-logo.jpg";
+            alt="festugen-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="fdm-logo.jpg";
+            alt="fdm-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="dtu-logo.jpg";
+            alt="dtu-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="dinero-logo.jpg";
+            alt="dinero-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="rockwool-logo.jpg";
+            alt="rockwool-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="orsted-logo.jpg";
+            alt="orsted-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="american-express-logo.jpg";
+            alt="american-express-logo"
+          ) {}
+          @defer (
+            reference-logo.html;
+            root=root;
+            image="visma-logo.jpg";
+            alt="visma-logo"
+          ) {}
+        </ul>
       </div>
-      <ul
-        class="mt-12 grid grid-cols-3 items-center gap-x-6 gap-y-8 sm:grid-cols-4 lg:grid-cols-5 md:gap-x-10"
-      >
-        @defer (reference-logo.html; root=root; alt="Logo Nordisk Film") {}
-        @defer (reference-logo.html; root=root; alt="Logo Nimb Hotel") {} @defer
-        (reference-logo.html; root=root; alt="Logo Miljøstyrelsen") {} @defer
-        (reference-logo.html; root=root; alt="Logo IBM") {} @defer
-        (reference-logo.html; root=root; alt="Logo Festugen") {} @defer
-        (reference-logo.html; root=root; alt="Logo FDM") {} @defer
-        (reference-logo.html; root=root; alt="Logo Frederikssund Festival") {}
-        @defer (reference-logo.html; root=root; alt="Logo DTU") {} @defer
-        (reference-logo.html; root=root; alt="Logo Dinero") {} @defer
-        (reference-logo.html; root=root; alt="Logo Rockwool") {} @defer
-        (reference-logo.html; root=root; alt="Logo Ørsted") {} @defer
-        (reference-logo.html; root=root; alt="Logo American Express") {} @defer
-        (reference-logo.html; root=root; alt="Logo Visma") {}
-      </ul>
-    </div>
-  </section>
-  <section class="bg-ink text-paper">
-    <div class="wrap py-16 md:py-24">
-      <p class="eyebrow">Referencer</p>
-      <h2 class="mt-4 text-3xl">Anbefalinger</h2>
-      <div class="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-        @defer (testimonial.html; quote="FestOrkestret løftede vores fest til et
-        højere niveau og fyldte dansegulvet fra først til sidst."; author="Lone
-        Schou, Thura") {} @defer (testimonial.html; quote="Vi havde en rigtig
-        god fest. De skabte rigtig god danselyst. Tusind tak for den gode
-        vejledning."; author="Pia, RockWool") {} @defer (testimonial.html;
-        quote="De var talentfulde, professionelle og rigtig gode til at læse
-        publikum og tilpasse setlisten."; author="Kasper og Karoline, bryllup")
-        {} @defer (testimonial.html; quote="Alle var glade, og dansegulvet var
-        fyldt fra start til slut."; author="Lisbeth Nielsen, FDM") {} @defer
-        (testimonial.html; quote="FestOrkestret leverede virkelig varen. Tip top
-        over hele linjen og topkarakter herfra!"; author="Mette og Kenneth,
-        bryllup") {} @defer (testimonial.html; quote="Setlisten var den helt
-        rigtige blanding, og alle dansede, som var vi i tyverne igen.";
-        author="Andy, 50-års fødselsdag") {}
+    </section>
+    <section class="bg-ink text-paper">
+      <div class="wrap grid gap-8 py-20 md:grid-cols-3">
+        @defer (
+          testimonial.html;
+          quote="Dansegulvet var fyldt fra start til
+      slut.";
+          author="Lone Schou"
+        ) {}
+        @defer (
+          testimonial.html;
+          quote="De skabte
+      rigtig god danselyst.";
+          author="Pia, RockWool"
+        ) {}
+        @defer (
+          testimonial.html;
+          quote="Professionelle og gode til at læse publikum.";
+          author="Kasper og Karoline"
+        ) {}
       </div>
-    </div>
-  </section>
-</main>
+    </section>
+  </main>
 }
