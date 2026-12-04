@@ -20,7 +20,7 @@
         class="absolute inset-0 h-full w-full object-cover animate-kenburns"
       />
       <div
-        class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/20"
+        class="absolute inset-0 bg-linear-to-t from-black via-black/60 to-black/20"
       ></div>
       <div class="relative wrap pb-16 pt-32">
         <h1 class="max-w-5xl text-[clamp(2.2rem,6vw,4.7rem)] leading-[1.05]">
@@ -54,12 +54,14 @@
           image="bryllup.jpg";
           title="Bryllupper"
         ) {}
+
         @defer (
           feature-card.html;
           root=root;
           image="firmafest.jpg";
           title="Firmafester"
         ) {}
+
         @defer (
           feature-card.html;
           root=root;

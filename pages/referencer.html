@@ -22,6 +22,7 @@
       <div class="wrap py-20">
         <h2 class="text-3xl">Referencer</h2>
         <ul class="mt-12 grid grid-cols-3 gap-8 md:grid-cols-5">
+          <!-- TODO: ind i site.json -->
           @defer (
             reference-logo.html;
             root=root;
@@ -99,18 +100,19 @@
     </section>
     <section class="bg-ink text-paper">
       <div class="wrap grid gap-8 py-20 md:grid-cols-3">
+        <!-- TODO: ind i site.json -->
         @defer (
           testimonial.html;
-          quote="Dansegulvet var fyldt fra start til
-      slut.";
+          quote="Dansegulvet var fyldt fra start til slut.";
           author="Lone Schou"
         ) {}
+
         @defer (
           testimonial.html;
-          quote="De skabte
-      rigtig god danselyst.";
+          quote="De skabte rigtig god danselyst.";
           author="Pia, RockWool"
         ) {}
+
         @defer (
           testimonial.html;
           quote="Professionelle og gode til at læse publikum.";

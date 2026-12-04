@@ -15,8 +15,7 @@
       page-hero.html;
       root=root;
       heading="Downloads";
-      intro="Download
-  pressemeddelelse, repertoireliste og pressebilleder.";
+      intro="Download pressemeddelelse, repertoireliste og pressebilleder.";
       image="downloads-hero.jpg"
     ) {}
     <section class="bg-paper">
@@ -33,8 +32,9 @@
               class="text-coral"
               href="{{ root }}assets/pressefoto-1.jpg"
               download
-              >Download billede</a
             >
+              Download billede
+            </a>
           }
           @defer (
             content-image.html;
@@ -46,15 +46,21 @@
               class="text-coral"
               href="{{ root }}assets/pressefoto-2.jpg"
               download
-              >Download billede</a
             >
+              Download billede
+            </a>
           }
           <p class="mt-8">
-            <a class="btn" href="{{ root }}assets/pressemeddelelse.pdf" download
-              >Download pressemeddelelse</a
+            <a
+              class="btn"
+              href="{{ root }}assets/pressemeddelelse.pdf"
+              download
             >
+              Download pressemeddelelse
+            </a>
           </p>
         </article>
+
         @defer (
           contact-aside.html;
           root=root;

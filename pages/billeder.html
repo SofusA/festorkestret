@@ -15,15 +15,17 @@
       page-hero.html;
       root=root;
       heading="Galleri";
-      intro="Billeder fra
-  nogle af de fester vi har spillet til.";
+      intro="Billeder fra nogle af de fester vi har spillet til.";
       image="gallery-hero.jpg"
     ) {}
     <section class="bg-ink text-paper">
       <div class="wrap py-20">
         <ul
-          class="grid grid-flow-dense auto-rows-[38vw] grid-cols-2 gap-2 md:auto-rows-[220px] md:grid-cols-4"
+          class="grid grid-flow-dense auto-rows-[38vw] grid-cols-2 gap-2 md:auto-rows-55 md:grid-cols-4"
         >
+          <!-- TODO: ind i site.json -->
+          <!-- TODO: Ikke class -->
+
           @defer (
             gallery-item.html;
             root=root;

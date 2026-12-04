@@ -12,16 +12,18 @@
   <body>
     <a
       href="#indhold"
-      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-coral focus:px-4 focus:py-2 focus:text-white"
-      >Spring til indhold</a
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-100 focus:bg-coral focus:px-4 focus:py-2 focus:text-white"
     >
+      Spring til indhold
+    </a>
     <header class="fixed inset-x-0 top-0 z-50 bg-ink text-paper shadow-sm">
-  <div class="wrap flex h-16 items-center justify-between gap-5 md:h-[72px]">
+  <div class="wrap flex h-16 items-center justify-between gap-5 md:h-18">
     <a
       href="/"
       class="shrink-0 font-display text-xl font-bold tracking-wide"
-      >FestOrkestret</a
     >
+      FestOrkestret
+    </a>
     <nav aria-label="Hovedmenu" class="hidden min-[1100px]:block">
       <ul class="flex items-center gap-6 text-sm">
         <li><a href="/om-os/">Om os</a></li>
@@ -35,9 +37,10 @@
       </ul>
     </nav>
     <div class="flex items-center gap-3">
-      <a class="btn hidden min-[1100px]:inline-flex" href="tel:+4523330309"
-        >Ring 23 33 03 09</a
-      ><button
+      <a class="btn hidden min-[1100px]:inline-flex" href="tel:+4523330309">
+        Ring 23 33 03 09
+      </a>
+      <button
         type="button"
         class="nav-toggle grid h-11 w-11 place-items-center text-2xl min-[1100px]:hidden"
         aria-expanded="false"
@@ -67,10 +70,11 @@
   </nav>
 </header>
 
+
     
   <main id="indhold">
     <section
-  class="relative isolate flex min-h-[440px] items-end overflow-hidden bg-ink text-paper md:min-h-[560px]"
+  class="relative isolate flex min-h-110 items-end overflow-hidden bg-ink text-paper md:min-h-140"
 >
   <img
     src="/assets/downloads-hero.jpg"
@@ -78,15 +82,14 @@
     class="absolute inset-0 -z-20 h-full w-full object-cover animate-kenburns"
   />
   <div
-    class="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/60 to-black/20"
+    class="absolute inset-0 -z-10 bg-linear-to-t from-black via-black/60 to-black/20"
   ></div>
   <div class="wrap pb-10 pt-32 md:pb-14 md:pt-40">
     <nav aria-label="Brødkrumme" class="mb-5 text-xs text-paper/70">
       <a href="/">Forside</a> / <span>Downloads</span>
     </nav>
     <h1 class="text-[clamp(1.9rem,1.1rem+3vw,3.6rem)]">Downloads</h1>
-    <p class="mt-5 max-w-2xl text-paper/85">Download
-  pressemeddelelse, repertoireliste og pressebilleder.</p>
+    <p class="mt-5 max-w-2xl text-paper/85">Download pressemeddelelse, repertoireliste og pressebilleder.</p>
   </div>
 </section>
 
@@ -101,12 +104,14 @@
     loading="lazy"
     class="w-full object-cover"
   />
+  
             <a
               class="text-coral"
               href="/assets/pressefoto-1.jpg"
               download
-              >Download billede</a
             >
+              Download billede
+            </a>
           
 </figure>
 
@@ -117,21 +122,28 @@
     loading="lazy"
     class="w-full object-cover"
   />
+  
             <a
               class="text-coral"
               href="/assets/pressefoto-2.jpg"
               download
-              >Download billede</a
             >
+              Download billede
+            </a>
           
 </figure>
 
           <p class="mt-8">
-            <a class="btn" href="/assets/pressemeddelelse.pdf" download
-              >Download pressemeddelelse</a
+            <a
+              class="btn"
+              href="/assets/pressemeddelelse.pdf"
+              download
             >
+              Download pressemeddelelse
+            </a>
           </p>
         </article>
+
         <aside class="lg:col-span-4 lg:col-start-9">
   <div class="border-t border-coral pt-6 lg:sticky lg:top-28">
     <p class="font-display text-xl">Skal vi spille til jeres fest?</p>
@@ -150,6 +162,7 @@
       </div>
     </section>
   </main>
+
 
     <footer class="relative overflow-hidden bg-ink text-paper">
   <img
@@ -175,8 +188,8 @@
   </div>
   <div class="relative border-t border-paper/10">
     <div class="wrap flex justify-between py-6 text-xs text-paper/50">
-      <span>© 2026 FestOrkestret</span
-      ><button type="button" data-top>Til toppen ↑</button>
+      <span>© 2026 FestOrkestret</span>
+      <button type="button" data-top>Til toppen ↑</button>
     </div>
   </div>
 </footer>
